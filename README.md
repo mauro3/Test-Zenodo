@@ -39,5 +39,7 @@ On GitHub:
 2) delete Tag
 - https://github.com/mauro3/Test-Zenodo/tags
 - click "..." and delelet, click through the warning
-  - Note: on cloned copies this will keep tag v1.0
-  
+  - Note:
+    - on cloned copies this will keep tag v1.0
+      To remove run `git fetch --prune --prune-tags origin`
+    - this does not count as "rewriting history", thus everyone can just pull fine

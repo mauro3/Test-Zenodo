@@ -1,6 +1,6 @@
 # Test-Zenodo
 
-This is just a test on whether the zip file on a zenodo release can be re-named.
+This is just a test on whether a version number on Zenodo can be changed, i.e. the number itself, the link to github (and version number there) and the name of the zip file.
 
 ## Steps
 
@@ -13,7 +13,7 @@ On Zenodo:
 - "Version" v1.0 -> v0.1
 - click "Publish" (click on "ok" in warning)
 
-2) To change zip-file name
+2) To change zip-file name (note, this only works within 30 days of publication)
 - edit button (again)
 - "Edit files" "Edit published files"
 - "I want to update the files with a new version" : "no"
